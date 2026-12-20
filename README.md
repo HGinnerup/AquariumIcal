@@ -6,6 +6,13 @@ An ESP32 downloads an iCalendar (`.ics`) feed, such as a Google Calendar, and sw
 The schedule is edited in any calendar app, from a phone or a browser, instead of in code or on timer switches.
 Recurring events and one-off changes ("lights on later this Sunday") are made the way any calendar event is.
 
+![The desktop build's log: events from a test calendar are started and finished on time, and a light event that ends the second the next one begins is finished and started again at once](docs/images/desktop-run.png)
+
+The image above is the desktop build run against a small test calendar.
+The light that was already on at start-up is started at once, and CO2 starts and stops on time.
+Where one `Light - Bright` event ends the second the next one begins, the end runs before the start, so the light stays on.
+The calendar dump at the start of the log is left out, and the run was stopped after its last event.
+
 ## What it does
 
 - Each event's title names an action: an event called `CO2` turns the CO2 relay on at its start and off at its end.
