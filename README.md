@@ -6,6 +6,13 @@ An ESP32 downloads an iCalendar (`.ics`) feed, such as a Google Calendar, and sw
 The schedule is edited in any calendar app, from a phone or a browser, instead of in code or on timer switches.
 Recurring events and one-off changes ("lights on later this Sunday") are made the way any calendar event is.
 
+![A week of the Google Calendar that runs the tank: every day CO2, a morning LED-strip event, Light - Bright from 08:00 to 22:00, an evening LED-strip event from 18:00 to 23:00, and Feed at 19:00](docs/images/calendar-week.png)
+
+![The tank beside a clock: as the clock turns 23:00:00, the tank's light goes off](docs/images/light-off-at-23.gif)
+
+The first image above is a week of the Google Calendar that runs the author's tank; the second shows the tank at 23:00, when the evening `WS2815 - Full white` event ends and the LED strip goes off on the second ([video](docs/images/light-off-at-23.mp4)).
+Everything readable on the computer screens in the clip, apart from the clock, is blurred.
+
 ![The desktop build's log: events from a test calendar are started and finished on time, and a light event that ends the second the next one begins is finished and started again at once](docs/images/desktop-run.png)
 
 The image above is the desktop build run against a small test calendar.
